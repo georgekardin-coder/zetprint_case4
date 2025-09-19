@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  color: #2c3e50;
+  margin: 0;
+}
+
+#auth-section {
+  margin: 20px 0;
+  text-align: center;
+}
+
+#auth-section input,
+#auth-section select {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin: 0 5px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #219653;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.filters select {
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  flex: 1;
+  min-width: 150px;
+}
+
+.book-card {
+  background: #f9f9f9;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 8px;
+  border-left: 4px solid #3498db;
+  position: relative;
+}
+
+.book-card.unavailable {
+  opacity: 0.6;
+  border-left-color: #e74c3c;
+}
+
+.book-card h3 {
+  margin: 0 0 10px 0;
+  color: #2c3e50;
+}
+
+.book-meta {
+  color: #7f8c8d;
+  margin: 5px 0;
+}
+
+.book-actions {
+  margin-top: 15px;
+}
+
+.rental-item {
+  background: #e8f4fd;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border-left: 4px solid #2980b9;
+}
+
+.admin-book-card {
+  background: #fef9e7;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 8px;
+  border-left: 4px solid #e67e22;
+}
+
+.form-group {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.form-group label {
+  display: block;
+  margin-top: 10px;
+}
+
+.admin-rental-item {
+  background: #f0e6f6;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border-left: 4px solid #9b59b6;
+}
+
+.warning {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+.success {
+  color: #27ae60;
+}

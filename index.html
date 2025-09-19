@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Книжный магазин</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📚 Книжный магазин</h1>
+      <div id="auth-section">
+        <div id="login-form">
+          <input type="text" id="username" placeholder="Имя пользователя" required>
+          <select id="user-role">
+            <option value="user">Пользователь</option>
+            <option value="admin">Администратор</option>
+          </select>
+          <button onclick="login()">Войти</button>
+        </div>
+        <div id="user-info" style="display: none;">
+          <span id="current-user"></span> (<span id="user-role-display"></span>)
+          <button onclick="logout()">Выйти</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Интерфейс пользователя -->
+      <section id="user-interface" style="display: none;">
+        <h2>Каталог книг</h2>
+        <div class="filters">
+          <select id="filter-category" onchange="renderBookList()">
+            <option value="">Все категории</option>
+          </select>
+          <select id="filter-author" onchange="renderBookList()">
+            <option value="">Все авторы</option>
+          </select>
+          <select id="filter-year" onchange="renderBookList()">
+            <option value="">Все года</option>
+          </select>
+        </div>
+        <div id="book-list"></div>
+        <h3>Мои аренды</h3>
+        <div id="rentals-list"></div>
+      </section>
+
+      <!-- Интерфейс администратора -->
+      <section id="admin-interface" style="display: none;">
+        <h2>Управление книгами</h2>
+        <div id="admin-book-list"></div>
+        <h3>Добавить новую книгу</h3>
+        <div class="form-group">
+          <input type="text" id="new-title" placeholder="Название книги" required>
+          <input type="text" id="new-author" placeholder="Автор" required>
+          <input type="number" id="new-year" placeholder="Год" min="1000" max="2025" required>
+          <input type="text" id="new-category" placeholder="Категория (например: Фантастика)" required>
+          <input type="number" id="new-price" placeholder="Цена аренды (₽)" min="0" step="0.01" required>
+          <label><input type="checkbox" id="new-available"> Доступна для аренды</label>
+          <button onclick="addBook()">Добавить книгу</button>
+        </div>
+        <h3>Пользователи с активными арендами</h3>
+        <div id="admin-rentals"></div>
+        <button onclick="sendReminders()">Отправить напоминания об окончании аренды</button>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
